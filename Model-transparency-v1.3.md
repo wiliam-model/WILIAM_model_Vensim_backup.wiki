@@ -1,0 +1,13 @@
+The development of a shared database is a key part of the project, as it aims to provide a reliable and transparent mean that gives an overview on the Symbols used in the WILIAM model, their metadata and their continuous update, both for the modellers involved in the development of the WILIAM model, as well as for external users. The shared database also aims to provide a mean for the organisation of information for the dissemination of project outputs.  
+The shared database and open database management system developed in the LOCOMOTION project consists of three different parts: 
+
+* The first part of the database, which is called Data Dictionary, includes information on the Symbols developed within the project (variables, historical data, constants, parameters, scenario parameters, etc.) and used in the models and information related to their metadata, as well as acronyms, semantic rules, etc. A specific protocol has been defined for the Data Dictionary in order to validate modifications based on the roles of users. The purpose of the Data Dictionary is to enhance the transparency of the model by disclosing all the Symbols and data sources used.
+* The second and third part of the database of the narrative description of simulated scenarios and the main output variables of WILIAM include information on the narrative description of selected storylines and selected simulated scenarios and the necessary details to access the inputs used for these scenarios, as well as, the future projections of the main output variables of the model for selected simulated scenarios. The purpose of the database of the narrative description of simulated scenarios and the main output variables of WILIAM is to be used as an instrument for dissemination of the results of WILIAM.
+
+These databases are related to v1.1 of the WILIAM model.
+
+## Accesibility
+
+The Data Dictionary web application is currently hosted in CRES servers with URL: http://www.cres.gr/LOCOMOTION_client. The Data Dictionary is accessible in the LOCOMOTION project website with URL: https://www.locomotion-h2020.eu/locomotion-models/database/. 
+
+The web application of the Database of the main output variables of WILIAM is currently hosted in CRES servers with URL: http://www.cres.gr/LOCOMOTION_scenarios. The Database is available in the LOCOMOTION project website with URL: https://www.locomotion-h2020.eu/locomotion-models/database/.

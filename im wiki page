@@ -1,0 +1,71 @@
+[1mdiff --git a/1.2-BETA-(Vensim).md b/1.2-BETA-(Vensim).md[m
+[1mindex 003221e..be14787 100644[m
+[1m--- a/1.2-BETA-(Vensim).md[m
+[1m+++ b/1.2-BETA-(Vensim).md[m
+[36m@@ -7,7 +7,7 @@[m [mBelow is a synthesis list of the main changes introduced in the v1.2 (Vensim) by[m
+ * Updated Documentation[m
+ * Updated data[m
+ * Cleaning of views[m
+[31m-* Update, documentation, usability and addition of policies to the scenario_parameters.xlsx. This version includes a total of 88 input scenario parameters and all modules are well-covered[m
+[32m+[m[32m* Update, documentation, usability and addition of policies to the scenario\_parameters.xlsx. This version includes a total of 88 input scenario parameters and all modules are well-covered[m
+ * Bug fixes[m
+ * Update of model SWITCHES[m
+ * Code optimization: size of the model (.mdl) has been kept constant and the size of model parameters files has been reduced by 2/3[m
+[36m@@ -15,19 +15,19 @@[m [mBelow is a synthesis list of the main changes introduced in the v1.2 (Vensim) by[m
+ * Update of model diagrams[m
+ * Update of .vpmx for users of freeware [Vensim Model Reader](https://vensim.com/vensim-model-reader/)[m
+ [m
+[31m-## Demography [m
+[32m+[m[32m## Demography[m
+ [m
+ * Updated version of households composition[m
+ [m
+[31m-## Society [m
+[32m+[m[32m## Society[m
+ [m
+ * New view with the modelling of nutrition indicators[m
+ [m
+[31m-## Economy and finance [m
+[32m+[m[32m## Economy and finance[m
+ [m
+ ### General[m
+ [m
+[31m-* Inclusion of main policy parameters of economy module and their documentation in scenario_parameters.xslx. Explanations on how to develop a consistent scenario.[m
+[32m+[m[32m* Inclusion of main policy parameters of economy module and their documentation in scenario\_parameters.xslx. Explanations on how to develop a consistent scenario.[m
+ [m
+ ### Labour[m
+ [m
+[36m@@ -65,7 +65,7 @@[m [mBelow is a synthesis list of the main changes introduced in the v1.2 (Vensim) by[m
+ [m
+ ### Variability Management[m
+ [m
+[31m-* Fixed bug in PROSTO_dedicated_capacity_expansion[m
+[32m+[m[32m* Fixed bug in PROSTO\_dedicated\_capacity\_expansion[m
+ [m
+ ## Materials[m
+ [m
+[36m@@ -76,7 +76,7 @@[m [mBelow is a synthesis list of the main changes introduced in the v1.2 (Vensim) by[m
+ ### Gas[m
+ [m
+ * Decoupling of the price function of Oil and gas after 2020. Now one price function for before 2020 and one for after[m
+[31m-* Introduction of a price filter similar to the one applied in Oil [m
+[32m+[m[32m* Introduction of a price filter similar to the one applied in Oil[m
+ [m
+ ### Fossil Fuels in General[m
+ [m
+[36m@@ -91,12 +91,13 @@[m [mBelow is a synthesis list of the main changes introduced in the v1.2 (Vensim) by[m
+ [m
+ * Fixed bugs for rest of economy calculation and requirements for RES and EV and in relation to amount of resources extracted compared to available reserves and resources, which was affecting subtechnology allocation[m
+ [m
+[31m-## Land-use and water [m
+[32m+[m[32m## Land-use and water[m
+ [m
+ * Error solved in signal of availability of forest products[m
+ * Updated livestock parameters[m
+ [m
+[31m-## Climate [m
+[32m+[m[32m## Climate[m
+ [m
+ * Validation of total GHG emissions[m
+ * Update CH4 and N2O emission factors[m
+[41m+[m
